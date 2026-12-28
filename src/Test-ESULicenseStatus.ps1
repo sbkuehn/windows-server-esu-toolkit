@@ -53,14 +53,11 @@ function Test-ESULicenseStatus {
     $scriptBlock = {
         param($ActivationID)
 
-        $arguments = if ($ActivationID) {
-            "C:\Windows\System32\slmgr.vbs /dlv $ActivationID"
-        }
-        else {
-            "C:\Windows\System32\slmgr.vbs /dlv"
-        }
+        # Keep the script path plus each argument as separate items, so cscript gets all of them
+        $arguments = @('//NoLogo', 'C:\Windows\System32\slmgr.vbs', '/dlv')
+        if ($ActivationID) { $arguments += $ActivationID }
 
-        $output = cscript.exe //NoLogo $arguments.Split(' ', 2)[1]
+        $output = cscript.exe @arguments
 
         [PSCustomObject]@{
             ComputerName  = $env:COMPUTERNAME
