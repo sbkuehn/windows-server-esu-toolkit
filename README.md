@@ -1,6 +1,6 @@
 # Windows Server ESU Toolkit
 
-Companion code for the Cloudy Musings post **"Ragnarok for Windows Server: A Practitioner's Guide to Extended Security Updates."**
+Companion code for the Wrong Roads Worth Taking post **"Ragnarok for Windows Server: A Practitioner's Guide to Extended Security Updates."**
 
 This module wraps the exact PowerShell and `slmgr.vbs` commands shown in that post into four reusable, parameterized functions. It does not add functionality beyond what's covered there, no cost calculators, no Azure Resource Manager calls, no scope creep. If you read the post, this is that same tooling made pipeline-friendly and safe to reuse across a fleet instead of copy-pasted one server at a time.
 
@@ -56,4 +56,4 @@ MIT. See [`LICENSE`](LICENSE).
 
 ## Author
 
-Shannon Eldridge-Kuehn ([Cloudy Musings](https://shankuehn.io))
+Shannon Eldridge-Kuehn ([Wrong Roads Worth Taking](https://wrongroadsworthtaking.com))
